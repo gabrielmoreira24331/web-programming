@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>testando seletores</title>
+    <style>
+      ol > ul {
+          color : red;
+      }
+      
+      a[href="facebook.com"] {
+          color : red;
+      }
+    </style>
+  </head>  
+  <body>
+        <h1>Testando seletores:</h1>
+        <h3>
+          utilizando seletores para modificar específicamente a sublista:
+      </h3>
+        <ol>
+          <li>primeiro</li>
+          <li>segundo</li>
+          <ul>
+            <li>sub primeiro</li>
+            <li>sub segundo</li>
+            <li>sub terceiro</li>
+          </ul>
+          <li>primeiro</li>
+    </ol>
+     <h3>
+          modificando atributos:
+       
+      </h3>
+    <ul>
+            <li><a href="facebook.com">facebook</a></li>
+            <li><a href="google.com">google</a></li>
+            <li><a href="html-css-js.com">html editor</a></li>
+            
+          </ul>
+  </body>
+</html>

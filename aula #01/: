@@ -1,0 +1,8 @@
+ul {
+  fonte-size: red; }
+
+ol {
+  fonte-size: 18px;
+  color: red; }
+
+/*# sourceMappingURL=:.map */

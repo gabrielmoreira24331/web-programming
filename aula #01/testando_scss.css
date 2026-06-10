@@ -1,0 +1,13 @@
+@charset "UTF-8";
+ul {
+  font-size: 18px;
+  /* Corrigido para 'font' e com tamanho válido */
+  color: red;
+  /* Adicionado a cor aqui para aplicar na sua lista do HTML */ }
+
+ol {
+  font-size: 18px;
+  /* Corrigido para 'font' */
+  color: red; }
+
+/*# sourceMappingURL=testando_scss.css.map */

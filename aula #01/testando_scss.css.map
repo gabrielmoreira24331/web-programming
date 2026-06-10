@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": ";AAEA,EAAG;EACC,SAAS,EAAG,IAAI;EAAE,gDAAgD;EAClE,KAAK,EAJA,GAAG;EAIU,6DAA6D;;AAGnF,EAAG;EACC,SAAS,EAAG,IAAI;EAAE,2BAA2B;EAC7C,KAAK,EATA,GAAG",
+"sources": ["testando_scss.scss"],
+"names": [],
+"file": "testando_scss.css"
+}

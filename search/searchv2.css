@@ -8,11 +8,13 @@
     box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.08);
     border-radius: 26px;
     margin: 0 auto;
-    width : 584px;
+    max-width : 584px;
+    width : 90%;
     height : 52px;
     padding-left : 30px;
     margin-bottom : 20px; 
     margin-top : 20px;
+    box-sizing: border-box;
 }
 
 
@@ -25,7 +27,7 @@
   justify-content: flex-start; 
   
   /* 2. Controla a folga do topo. Quanto MENOR o número, MAIS PARA CIMA o conteúdo sobe */
-  padding-top: 250px;
+  padding-top: 10vh;
   
 }
 
@@ -77,3 +79,7 @@ ul li a {
   font-size: 13px;
 }
 
+img, video {
+  max-width: 100%;
+  height: auto;
+}
